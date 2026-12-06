@@ -1,0 +1,20 @@
+[
+  {
+    "img": "work-1.webp",
+    "source_file": "b2/imgs/weber-tree-service/1.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Bucket truck with its boom raised into tall trees in a fenced back yard, cut branches on the ground",
+    "by_owner": null,
+    "author": ""
+  },
+  {
+    "img": "work-2.webp",
+    "source_file": "b2/imgs/weber-tree-service/2.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Worker operating a yellow stump grinder in a back yard, with wood chips and dirt around it",
+    "by_owner": null,
+    "author": ""
+  }
+]
